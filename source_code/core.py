@@ -28,9 +28,12 @@ def add_session(subject, topic, hours, status):
 def get_sessions():
     return sessions
 def search_sessions(keyword):
+    cleaned = keyword.strip()
+    if not cleaned:
+        return []
     result = []
     for s in sessions:
-        if keyword.lower() in s["subject"].lower() or keyword.lower() in s["topic"].lower():
+        if cleaned.lower() in s["subject"].lower() or cleaned.lower() in s["topic"].lower():
             result.append(s)
     return result
 def sort_sessions(option):
