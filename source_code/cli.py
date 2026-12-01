@@ -1,3 +1,5 @@
+# "I acknowledge the use of Microsoft
+# ChatGPT (OpenAI) to review my code 
 import core
 def show_sessions(data):
     if not data:
